@@ -1,0 +1,14 @@
+# requirements.txt  (不包含 torch/torchvision/torchaudio)
+transformers==4.40.2
+datasets==2.19.0
+accelerate==0.31.0
+tokenizers==0.19.1
+
+scikit-learn==1.3.2
+numpy==1.26.4
+pandas==2.1.4
+matplotlib==3.8.3
+umap-learn==0.5.5
+tqdm==4.66.2
+
+

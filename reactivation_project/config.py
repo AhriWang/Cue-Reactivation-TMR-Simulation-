@@ -1,0 +1,38 @@
+MODEL_NAME = "distilbert-base-uncased"
+SEED = 0
+
+TRAIN_SAMPLE_SIZE = 120_000
+TEST_SAMPLE_SIZE  = 20_000
+
+NGRAM_RANGE = (1, 2)
+MIN_DF = 50
+MAX_DF = 0.5
+SHARED_MIN_COUNT = 60
+TOP_K_CUES = 40
+
+HOLDOUT_RATIO = 0.2
+
+MAX_LEN = 128
+BATCH_TRAIN = 32
+BATCH_EVAL = 64
+
+S1_EPOCHS = 3
+S1_LR     = 2e-5
+
+S2_EPOCHS = 1
+S2_LR     = 1e-5
+S2_HEAD_ONLY = True
+S2_POS_RATIO = 1.0
+
+DL_STEPS = 30
+DL_LR    = 1e-6
+DL_LAMBDA = 0.3
+DL_MU     = 0.5
+DL_FORGET_TOPK = 300
+DL_POS_STABILIZER = 300
+
+OUT_DIR = "outputs"
+S1_DIR = f"{OUT_DIR}/stage1"
+S2_DIR = f"{OUT_DIR}/stage2"
+PLOTS_DIR = f"{OUT_DIR}/plots"
+CACHE_DIR = "cache"
